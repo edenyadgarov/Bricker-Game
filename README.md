@@ -11,6 +11,10 @@ A 2D brick-breaking game developed in Java as part of the Object-Oriented Progra
 
 The project focuses on modular software architecture, object-oriented design, and interactive game mechanics using the DanoGameLab framework.
 
+## Gameplay Preview
+
+![Bricker Gameplay](gameplay.png)
+
 ## Game Features
 
 - Keyboard-controlled paddle.
